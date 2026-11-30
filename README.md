@@ -6,6 +6,7 @@
   <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
   <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp;
   <a href="#selected-projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#github-history"><b>Activity</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/ankitpanda226?tab=repositories"><b>All repositories ↗</b></a>
 </p>
 
@@ -87,6 +88,25 @@ approach:    build → validate → measure → refine
 
 - **[CollectiveForge](https://github.com/ankitpanda226/CollectiveForge)** — Multi-GPU NCCL AllReduce correctness and benchmarking, with an independent CPU ring model.
 - **[RevocableFlow](https://github.com/ankitpanda226/revocable-flow)** — A benchmark and offline evaluation framework for changing privacy permissions in tool-using LLM agents.
+
+## GitHub history
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/output/stats.svg" alt="GitHub statistics for Ankit Panda, generated from public GitHub data" />
+  <img width="49%" src="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/output/languages.svg" alt="Languages by code bytes across owned public repositories, excluding forks" />
+</p>
+
+<p align="center"><sub>Refreshed daily · Contributions cover the past 12 months · Languages reflect code volume, not proficiency.</sub></p>
+
+### A little motion in the commit graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/output/snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/output/snake.svg" alt="Animated snake moving through Ankit Panda's GitHub contribution calendar" />
+</picture>
+
+<p align="center"><sub>A playful view of the contribution calendar · Built with <a href="https://github.com/Platane/snk">snk</a></sub></p>
 
 ## Engineering principles
 
