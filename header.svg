@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Ankit Panda — software, AI and GPU systems</title>
+<desc id="desc">A midnight-blue banner with mint and violet circuitry. Building software from interfaces to kernels.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1224"/><stop offset="1" stop-color="#171b38"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#77f2cf"/><stop offset="1" stop-color="#b6a0ff"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ca9d2" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="22" fill="url(#grid)"/>
+<path d="M0 390H1200" stroke="url(#accent)" stroke-width="4"/>
+<circle cx="1050" cy="65" r="200" fill="#8771ee" opacity=".05"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="64" y="68" fill="#83e9cf" font-size="14" letter-spacing="4">SOFTWARE / AI / SYSTEMS</text>
+<text x="60" y="151" fill="#f3f6ff" font-size="66" font-weight="700" letter-spacing="-2">Ankit Panda<tspan fill="#83e9cf">.</tspan></text>
+<text x="64" y="201" fill="#c2cbe1" font-size="24">From thoughtful interfaces</text>
+<text x="64" y="236" fill="#c2cbe1" font-size="24">to the kernels underneath.</text>
+<rect x="64" y="285" width="205" height="36" rx="18" fill="#18352f" stroke="#31584e"/>
+<text x="86" y="309" fill="#9aefd8" font-size="13" letter-spacing="1">BUILD · MEASURE · REFINE</text>
+<text x="64" y="361" fill="#8e9ab6" font-size="13" letter-spacing="2">@ANKITPANDA226</text>
+</g>
+<g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".55">
+<rect x="850" y="105" width="170" height="170" rx="22"/>
+<rect x="872" y="127" width="126" height="126" rx="12"/>
+<path d="M850 145H790V100H738M850 190H755M850 235H792V299H735M1020 145H1080V95H1130M1020 190H1135M1020 235H1080V302H1130M895 105V65M935 105V40M975 105V65M895 275V322M935 275V349M975 275V322"/>
+<circle cx="738" cy="100" r="5"/><circle cx="755" cy="190" r="5"/><circle cx="735" cy="299" r="5"/><circle cx="1130" cy="95" r="5"/><circle cx="1135" cy="190" r="5"/><circle cx="1130" cy="302" r="5"/>
+</g>
+<text x="935" y="207" text-anchor="middle" font-family="monospace" font-size="44" fill="#d3c8ff">&lt;/&gt;</text>
+<circle cx="755" cy="190" r="5" fill="#77f2cf"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="1135" cy="190" r="5" fill="#b6a0ff"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle>
+</svg>
