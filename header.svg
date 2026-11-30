@@ -1,31 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-<title id="title">Ankit Panda — software, AI and GPU systems</title>
-<desc id="desc">A midnight-blue banner with mint and violet circuitry. Building software from interfaces to kernels.</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1224"/><stop offset="1" stop-color="#171b38"/></linearGradient>
-<linearGradient id="accent"><stop stop-color="#77f2cf"/><stop offset="1" stop-color="#b6a0ff"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ca9d2" stroke-opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="400" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="400" rx="22" fill="url(#grid)"/>
-<path d="M0 390H1200" stroke="url(#accent)" stroke-width="4"/>
-<circle cx="1050" cy="65" r="200" fill="#8771ee" opacity=".05"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<text x="64" y="68" fill="#83e9cf" font-size="14" letter-spacing="4">SOFTWARE / AI / SYSTEMS</text>
-<text x="60" y="151" fill="#f3f6ff" font-size="66" font-weight="700" letter-spacing="-2">Ankit Panda<tspan fill="#83e9cf">.</tspan></text>
-<text x="64" y="201" fill="#c2cbe1" font-size="24">From thoughtful interfaces</text>
-<text x="64" y="236" fill="#c2cbe1" font-size="24">to the kernels underneath.</text>
-<rect x="64" y="285" width="205" height="36" rx="18" fill="#18352f" stroke="#31584e"/>
-<text x="86" y="309" fill="#9aefd8" font-size="13" letter-spacing="1">BUILD · MEASURE · REFINE</text>
-<text x="64" y="361" fill="#8e9ab6" font-size="13" letter-spacing="2">@ANKITPANDA226</text>
-</g>
-<g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".55">
-<rect x="850" y="105" width="170" height="170" rx="22"/>
-<rect x="872" y="127" width="126" height="126" rx="12"/>
-<path d="M850 145H790V100H738M850 190H755M850 235H792V299H735M1020 145H1080V95H1130M1020 190H1135M1020 235H1080V302H1130M895 105V65M935 105V40M975 105V65M895 275V322M935 275V349M975 275V322"/>
-<circle cx="738" cy="100" r="5"/><circle cx="755" cy="190" r="5"/><circle cx="735" cy="299" r="5"/><circle cx="1130" cy="95" r="5"/><circle cx="1135" cy="190" r="5"/><circle cx="1130" cy="302" r="5"/>
-</g>
-<text x="935" y="207" text-anchor="middle" font-family="monospace" font-size="44" fill="#d3c8ff">&lt;/&gt;</text>
-<circle cx="755" cy="190" r="5" fill="#77f2cf"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="1135" cy="190" r="5" fill="#b6a0ff"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">Ankit Panda — software, AI and GPU systems</title><desc id="d">Building across the stack, from interfaces to intelligence to infrastructure. Animated data paths connect three layers around a central chip.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1020"/><stop offset="1" stop-color="#161a35"/></linearGradient><linearGradient id="a"><stop stop-color="#77f2cf"/><stop offset="1" stop-color="#b6a0ff"/></linearGradient><radialGradient id="halo"><stop stop-color="#8268df" stop-opacity=".18"/><stop offset="1" stop-color="#8268df" stop-opacity="0"/></radialGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8ea4d1" stroke-opacity=".055"/></pattern></defs>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<rect x="1" y="1" width="1198" height="438" rx="24" fill="url(#bg)" stroke="#29314a"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
+<circle cx="945" cy="210" r="220" fill="url(#halo)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="60" y="62" fill="#77f2cf" font-size="13" letter-spacing="3.5">ANKITPANDA226 / ENGINEERING PORTFOLIO</text><text x="56" y="145" fill="#f4f7ff" font-size="72" font-weight="700" letter-spacing="-2.5">Ankit Panda<tspan fill="#77f2cf">.</tspan></text><text x="60" y="199" fill="#d3dcef" font-size="27">Building across the stack.</text><text x="60" y="237" fill="#9daecb" font-size="22">Interfaces. Intelligence. Infrastructure.</text><path d="M60 272H630" stroke="#2b3650"/><text x="60" y="310" fill="#b5c2db" font-size="17">Full-stack applications · AI tools · GPU systems</text><text x="60" y="369" fill="#77f2cf" font-size="14" letter-spacing="2">BUILD</text><text x="149" y="369" fill="#61718e" font-size="14">/</text><text x="179" y="369" fill="#b6a0ff" font-size="14" letter-spacing="2">VALIDATE</text><text x="315" y="369" fill="#61718e" font-size="14">/</text><text x="345" y="369" fill="#8ac6ff" font-size="14" letter-spacing="2">REFINE</text></g>
+<g fill="none" stroke="#34415e"><circle cx="935" cy="210" r="151"/><circle cx="935" cy="210" r="117" stroke-dasharray="3 12"/><path d="M698 119H770L835 180M698 210H835M698 301H770L835 240M1035 180L1092 119H1154M1035 210H1154M1035 240L1092 301H1154"/></g>
+<g class="motion" fill="none" stroke-width="2"><circle cx="935" cy="210" r="151" stroke="#77f2cf" stroke-dasharray="70 879" opacity=".7"><animateTransform attributeName="transform" type="rotate" from="0 935 210" to="360 935 210" dur="24s" repeatCount="indefinite"/></circle><circle cx="935" cy="210" r="117" stroke="#b6a0ff" stroke-dasharray="30 705" opacity=".7"><animateTransform attributeName="transform" type="rotate" from="360 935 210" to="0 935 210" dur="18s" repeatCount="indefinite"/></circle><path d="M698 210H835" stroke="#77f2cf" stroke-dasharray="10 127"><animate attributeName="stroke-dashoffset" from="137" to="0" dur="3s" repeatCount="indefinite"/></path><path d="M1035 210H1154" stroke="#b6a0ff" stroke-dasharray="10 109"><animate attributeName="stroke-dashoffset" from="119" to="0" dur="3s" repeatCount="indefinite"/></path></g>
+<rect x="850" y="125" width="170" height="170" rx="28" fill="#111c30" stroke="url(#a)"/><rect x="866" y="141" width="138" height="138" rx="18" fill="#0c1527" stroke="#2c3e58"/>
+<text x="935" y="220" text-anchor="middle" font-family="monospace" font-size="46" fill="#e0d7ff">&lt;/&gt;</text><text x="935" y="251" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="3" fill="#8ba4c4">IDEA TO SYSTEM</text>
+<g font-family="monospace" font-size="12" text-anchor="middle"><rect x="887" y="44" width="96" height="27" rx="13" fill="#17352f"/><text x="935" y="62" fill="#8fe8d1">PRODUCT</text><rect x="1092" y="196" width="84" height="28" rx="14" fill="#292442"/><text x="1134" y="214" fill="#c7b6ff">AI</text><rect x="887" y="350" width="96" height="27" rx="13" fill="#182e42"/><text x="935" y="368" fill="#8ac6ff">SYSTEMS</text></g>
+<path d="M50 423H1150" stroke="url(#a)" opacity=".6"/>
 </svg>
