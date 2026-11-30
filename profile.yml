@@ -1,0 +1,90 @@
+name: Refresh profile visuals
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate public activity cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PYTHON'
+          import collections, datetime, html, json, os, pathlib, urllib.request
+          user = os.environ['PROFILE_USER']
+          token = os.environ['GH_TOKEN']
+          query = '''query($login:String!,$after:String){user(login:$login){contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions} repositories(first:100,after:$after,privacy:PUBLIC,isFork:false,ownerAffiliations:OWNER){totalCount pageInfo{hasNextPage endCursor} nodes{stargazerCount languages(first:100){edges{size node{name}}}}}}}'''
+          langs=collections.Counter(); stars=0; after=None
+          while True:
+              req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':query,'variables':{'login':user,'after':after}}).encode(),headers={'Authorization':'Bearer '+token,'User-Agent':'profile-cards','Content-Type':'application/json'})
+              with urllib.request.urlopen(req,timeout=30) as response: result=json.load(response)
+              if result.get('errors'): raise RuntimeError(result['errors'])
+              data=result['data']['user']; repos=data['repositories']; counts=data['contributionsCollection']
+              for repo in repos['nodes']:
+                  stars+=repo['stargazerCount']
+                  for edge in repo['languages']['edges']: langs[edge['node']['name']]+=edge['size']
+              if not repos['pageInfo']['hasNextPage']: break
+              after=repos['pageInfo']['endCursor']
+          out=pathlib.Path('dist'); out.mkdir(exist_ok=True)
+          date=datetime.datetime.now(datetime.timezone.utc).strftime('%d %b %Y')
+          def card(title,subtitle,body):
+              return f'''<svg xmlns="http://www.w3.org/2000/svg" width="580" height="310" viewBox="0 0 580 310" role="img"><title>{html.escape(title)}</title><rect x="1" y="1" width="578" height="308" rx="16" fill="#10182b" stroke="#33415d"/><path d="M25 1H555" stroke="#77f2cf" stroke-width="2"/><g font-family="Arial,Helvetica,sans-serif"><text x="28" y="44" fill="#f1f5ff" font-size="24" font-weight="700">{html.escape(title)}</text><text x="28" y="70" fill="#9eacc7" font-size="14">{html.escape(subtitle)}</text>{body}<text x="28" y="286" fill="#8897b2" font-size="12">Public GitHub data · Updated {date} UTC</text></g></svg>'''
+          rows=[('Public repositories',repos['totalCount']),('Stars across repositories',stars),('Commits · past 12 months',counts['totalCommitContributions']),('Pull requests · past 12 months',counts['totalPullRequestContributions']),('Issues / reviews · past 12 months',str(counts['totalIssueContributions'])+' / '+str(counts['totalPullRequestReviewContributions']))]
+          body=''
+          for i,(label,value) in enumerate(rows):
+              y=110+31*i
+              body+=f'<circle cx="31" cy="{y-5}" r="3" fill="#77f2cf"/><text x="46" y="{y}" fill="#bdc9df" font-size="17">{label}</text><text x="547" y="{y}" text-anchor="end" fill="#a99aff" font-size="20" font-weight="700">{value}</text>'
+          (out/'stats.svg').write_text(card('GitHub at a glance','Owned public repositories · contributions on GitHub',body))
+          top=langs.most_common(5); total=sum(langs.values()); colors=['#77f2cf','#b6a0ff','#8ac6ff','#f5c98b','#e8a1c4']; body=''; x=28
+          for i,(name,size) in enumerate(top):
+              width=524*size/total
+              body+=f'<rect x="{x:.2f}" y="96" width="{width:.2f}" height="12" fill="{colors[i]}"/>'; x+=width
+          other=total-sum(s for _,s in top)
+          if other: body+=f'<rect x="{x:.2f}" y="96" width="{524*other/total:.2f}" height="12" fill="#53627e"/>'
+          for i,(name,size) in enumerate(top):
+              y=141+24*i
+              body+=f'<circle cx="32" cy="{y-5}" r="5" fill="{colors[i]}"/><text x="47" y="{y}" fill="#bdc9df" font-size="17">{html.escape(name)}</text><text x="547" y="{y}" text-anchor="end" fill="#e4eaff" font-size="17">{size/total:.1%}</text>'
+          if not top: body+='<text x="28" y="145" fill="#bdc9df">No language data available yet.</text>'
+          (out/'languages.svg').write_text(card('Languages in the code','Share of code bytes · owned public repos · no forks',body))
+          print('Generated cards from public GitHub API data.')
+          PYTHON
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=%23b6a0ff&color_dots=%23ebedf0,%23c5f5e8,%237ce3c7,%2341b99b,%23217d68
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23b6a0ff&color_dots=%2310182b,%23213d43,%23397768,%2358baa0,%2377f2cf
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish generated SVGs
+        run: |
+          set -euo pipefail
+          cp -R dist "$RUNNER_TEMP/profile-visuals"
+          if git ls-remote --exit-code --heads origin output >/dev/null; then
+            git fetch origin output
+            git checkout -B output FETCH_HEAD
+          else
+            git checkout --orphan output
+            git rm -rf .
+          fi
+          cp "$RUNNER_TEMP/profile-visuals/"*.svg .
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- stats.svg languages.svg snake.svg snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh public profile visuals'
+          git push origin HEAD:output
