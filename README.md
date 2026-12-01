@@ -19,7 +19,7 @@ My work connects product engineering, AI infrastructure, and low-level computing
 ## Toolbox
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,fastapi,pytorch,sqlite,git,cmake,cloudflare&amp;perline=11&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,fastapi,pytorch,sqlite,git,cmake,cloudflare&amp;perline=11&amp;theme=light" /><img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,fastapi,pytorch,sqlite,git,cmake,cloudflare&amp;perline=11&amp;theme=light" alt="Python, C++, JavaScript, React, Node.js, FastAPI, PyTorch, SQLite, Git, CMake, and Cloudflare" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cjs%2Creact%2Cnodejs%2Cfastapi%2Cpytorch%2Csqlite%2Cgit%2Ccmake%2Ccloudflare&amp;perline=11&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cjs%2Creact%2Cnodejs%2Cfastapi%2Cpytorch%2Csqlite%2Cgit%2Ccmake%2Ccloudflare&amp;perline=11&amp;theme=light" /><img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,fastapi,pytorch,sqlite,git,cmake,cloudflare&amp;perline=11&amp;theme=light" alt="Python, C++, JavaScript, React, Node.js, FastAPI, PyTorch, SQLite, Git, CMake, and Cloudflare" /></picture>
 </p>
 
 <p align="center"><sub>Applications &amp; APIs &nbsp; / &nbsp; Retrieval &amp; AI tooling &nbsp; / &nbsp; CUDA &amp; GPU systems</sub></p>
