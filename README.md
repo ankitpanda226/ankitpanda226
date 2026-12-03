@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/main/header.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/main/header-light.svg" /><img src="./header-light.svg" width="100%" alt="Ankit Panda — building software from thoughtful interfaces to the kernels underneath" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/main/header.svg?v=20261203" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ankitpanda226/ankitpanda226/main/header-light.svg?v=20261203" /><img src="./header-light.svg?v=20261203" width="100%" alt="Ankit Panda — building software from thoughtful interfaces to the kernels underneath" /></picture>
 </p>
 
 <p align="center">
