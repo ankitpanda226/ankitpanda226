@@ -4,17 +4,23 @@
 
 <p align="center">
   <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#education"><b>Education</b></a> &nbsp;·&nbsp;
   <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp;
   <a href="#selected-projects"><b>Projects</b></a> &nbsp;·&nbsp;
   <a href="#contribution-trail"><b>Activity</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ankitpanda226?tab=repositories"><b>All repositories ↗</b></a>
+  <a href="https://www.linkedin.com/in/ankitpandaa/"><b>LinkedIn ↗</b></a>
 </p>
 
 ## About
 
 I build **software people can use** and explore **the systems underneath it** — from collaborative applications and AI developer tools to CUDA kernels and inference experiments.
 
-My work connects product engineering, AI infrastructure, and low-level computing. I care about clear architecture, inspectable behavior, and results supported by evidence.
+My projects connect product engineering with AI infrastructure and GPU computing. I focus on clear architecture, correctness, and reproducible evaluation.
+
+## Education
+
+**University of Massachusetts Amherst**  
+Master of Science in Computer Science
 
 ## Toolbox
 
